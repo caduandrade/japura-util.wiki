@@ -1,4 +1,4 @@
-Japura-Util is a collection of Java Utilities.
+Japura-Util is a Java utilities.
 
 The project is open source (under the LGPL license).
 
